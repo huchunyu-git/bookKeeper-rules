@@ -1,9 +1,9 @@
 {
-  "version_code": 131,
-  "version_name": "0.131.0",
+  "version_code": 132,
+  "version_name": "0.132.0",
   "apk_urls": [
     "https://raw.githubusercontent.com/huchunyu-git/bookKeeper-rules/main/apk/bookkeeper-latest.apk"
   ],
-  "apk_sha256": "460688386D6796E4A6987D6EE28E0A2A7CE929C262A430F6A852DE898DD2D49C",
-  "notes": "修复“预授权撤销”被记成一笔退款收入：预授权撤销/取消/解冻只是释放冻结额度，并没有真实退款，现在这类通知直接忽略，不再记账。升级后打开 App 会自动清理此前误记为收入的预授权撤销记录，并删掉与之对应的预授权冻结支出记录。"
+  "apk_sha256": "226150B98620A09681B65835A459E472C7DFC56D1CD2999610CD9749F4EEA513",
+  "notes": "修复在“权限”页面下拉点“版本更新 → 更新”后页面自动跳回最上方的问题：检查版本、下载进度、下载结束这几个刷新步骤现在都会保持当前滚动位置，页面不再移动。"
 }
